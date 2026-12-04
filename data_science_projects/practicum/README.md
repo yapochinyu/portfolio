@@ -12,7 +12,26 @@
 
 ## Полный каталог
 
-[Все 20 учебных проектов](README.md) · аналитика, SQL, статистика, табличный ML, временные ряды, NLP и компьютерное зрение.
+- [Возраст по фото · ResNet50](age-estimation/README.md) · [ноутбук](age-estimation/analysis.ipynb)
+- [Просрочки по кредитам](borrower-default-analysis/README.md) · [ноутбук](borrower-default-analysis/analysis.ipynb)
+- [«В один клик» · снижение покупательской активности](customer-activity/README.md) · [ноутбук](customer-activity/analysis.ipynb)
+- [Отбор молочного стада](dairy-herd-selection/README.md) · [ноутбук](dairy-herd-selection/analysis.ipynb)
+- [GoFast · экономика подписки](gofast-scooter-analytics/README.md) · [ноутбук](gofast-scooter-analytics/analysis.ipynb)
+- [Риск инфаркта · учебный кейс](heart-attack-risk/README.md) · [ноутбук](heart-attack-risk/analysis.ipynb)
+- [HR · удовлетворённость и увольнения](hr-satisfaction-attrition/README.md) · [ноутбук](hr-satisfaction-attrition/analysis.ipynb)
+- [Маркетинг · вероятность покупки](marketing-purchase-propensity/README.md) · [ноутбук](marketing-purchase-propensity/analysis.ipynb)
+- [Музыкальные привычки Москвы и Петербурга](music-listening/README.md) · [ноутбук](music-listening/analysis.ipynb)
+- [Выбор региона для нефтедобычи](oil-well-selection/README.md) · [ноутбук](oil-well-selection/analysis.ipynb)
+- [Цены на квартиры в Петербурге и области](real-estate-prices/README.md) · [ноутбук](real-estate-prices/analysis.ipynb)
+- [ДТП · риск виновности](road-accident-risk/README.md) · [ноутбук](road-accident-risk/analysis.ipynb)
+- [Российский кинопрокат и господдержка](russian-film-market/README.md) · [ноутбук](russian-film-market/analysis.ipynb)
+- [Spark MLlib · стоимость жилья в Калифорнии](spark-housing-prices/README.md) · [ноутбук](spark-housing-prices/analysis.ipynb)
+- [Температура звёзд · PyTorch](stellar-temperature/README.md) · [ноутбук](stellar-temperature/analysis.ipynb)
+- [Такси · почасовой прогноз спроса](taxi-demand-forecast/README.md) · [ноутбук](taxi-demand-forecast/analysis.ipynb)
+- [Телеком · прогноз оттока](telecom-churn-prediction/README.md) · [ноутбук](telecom-churn-prediction/analysis.ipynb)
+- [Поиск изображений по тексту](text-image-search/README.md) · [ноутбук](text-image-search/analysis.ipynb)
+- [Модерация · токсичные комментарии](toxic-comments/README.md) · [ноутбук](toxic-comments/analysis.ipynb)
+- [Оценка стоимости автомобилей](used-car-prices/README.md) · [ноутбук](used-car-prices/analysis.ipynb)
 
 ## Суммарный стек
 
