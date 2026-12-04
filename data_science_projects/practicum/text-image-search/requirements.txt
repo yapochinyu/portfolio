@@ -1,0 +1,14 @@
+pandas>=2.2,<3
+numpy>=1.26,<2
+Pillow
+torch
+torchvision
+sentence-transformers
+scikit-learn>=1.5,<1.7
+lightgbm
+optuna
+xgboost
+joblib
+wordcloud
+matplotlib
+jupyterlab

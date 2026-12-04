@@ -1,0 +1,10 @@
+pandas>=2.2,<3
+numpy>=1.26,<2
+phik
+scikit-learn>=1.5,<1.7
+shap>=0.46,<0.50
+xgboost
+statsmodels
+matplotlib
+seaborn
+jupyterlab

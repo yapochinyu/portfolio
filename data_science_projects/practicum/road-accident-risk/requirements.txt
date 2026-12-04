@@ -1,0 +1,12 @@
+pandas>=2.2,<3
+numpy>=1.26,<2
+phik
+scikit-learn>=1.5,<1.7
+catboost
+lightgbm
+sqlalchemy
+psycopg2-binary
+plotly
+matplotlib
+seaborn
+jupyterlab
